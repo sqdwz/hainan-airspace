@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-27 12:14:55",
+  "updated_at": "2026-11-29 12:05:57",
   "status": "none",
   "impact_level": "none",
   "affects_hainan": false,
@@ -9,13 +9,11 @@
   "named": false,
   "headline": "热带系统状态待核验，沿用上一轮记录",
   "source_time": "2026-11-25",
-  "forecast_period": "2026-11-25 08:00至2026-11-28 08:00",
-  "summary": "本轮关键气象来源未通过当日时效核验，保留11月25日有效记录及其预报时段，不作为今日实况。",
+  "forecast_period": "2026-11-29 08:00至2026-12-02 08:00（普通天气公报；热带系统状态仍继承旧记录）",
+  "summary": "热带系统状态沿用旧记录；29日08时天气公报已核验普通风雨风险，其他关键来源未全部核验。",
   "hazards": [
-    "25日至26日南海北部和中部6—7级风、阵风8级",
-    "25日至26日北部湾5—6级风、阵风7级",
-    "26日至28日部分南海海域阵风7级",
-    "25日至28日海南岛部分地区小雨"
+    "29日08时至30日08时南海东北部和中部部分海域7—8级风、阵风9—10级",
+    "30日08时至12月1日08时海南岛部分地区小到中雨"
   ],
   "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
   "sources": [
@@ -23,23 +21,23 @@
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
       "ok": false,
-      "note": "页面可访问，但未确认2026-11-27有效正文",
+      "note": "当日正文复核超时",
       "source_error": true,
       "source_unavailable": true
     },
     {
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-      "ok": false,
-      "note": "页面可访问，但未确认2026-11-27有效正文",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "29日08时正文已核验：南海东北部和中部部分海域阵风9—10级，30日至12月1日海南部分地区小到中雨",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
       "url": "https://www.nmc.cn/f/p-452",
       "ok": false,
-      "note": "页面可访问，但未确认2026-11-27有效正文",
+      "note": "当日正文复核超时",
       "source_error": true,
       "source_unavailable": true
     },
@@ -47,7 +45,7 @@
       "name": "中央气象台台风快讯",
       "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
       "ok": false,
-      "note": "本轮访问超时",
+      "note": "访问超时",
       "source_error": true,
       "source_unavailable": true
     },
@@ -55,7 +53,7 @@
       "name": "中央气象台台风公报",
       "url": "https://www.nmc.cn/publish/typhoon/warning.html",
       "ok": false,
-      "note": "页面可访问，但未确认2026-11-27有效正文",
+      "note": "访问超时",
       "source_error": true,
       "source_unavailable": true
     },
@@ -63,7 +61,7 @@
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
       "ok": false,
-      "note": "页面可访问，但未确认2026-11-27有效正文",
+      "note": "状态复核超时",
       "source_error": true,
       "source_unavailable": true
     },
@@ -71,7 +69,7 @@
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
       "ok": false,
-      "note": "页面可访问，但未确认2026-11-27有效正文",
+      "note": "返回29日13时产品，晚于本轮截止时间",
       "source_error": true,
       "source_unavailable": true
     },
@@ -79,23 +77,22 @@
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "返回2025年历史内容及科普，未确认当日预警",
+      "note": "页面为预警科普，未确认当日市县预警",
       "source_error": true,
       "source_unavailable": true
     }
   ],
   "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
   "stale": true,
-  "stale_reason": "中央气象台每日天气提示：页面可访问，但未确认2026-11-27有效正文；中央气象台天气公报：页面可访问，但未确认2026-11-27有效正文；中央气象台海洋天气公报：页面可访问，但未确认2026-11-27有效正文；中央气象台台风快讯：本轮访问超时；中央气象台台风公报：页面可访问，但未确认2026-11-27有效正文；中央气象台台风预警：页面可访问，但未确认2026-11-27有效正文；海南省气象台海洋天气：页面可访问，但未确认2026-11-27有效正文；海南市县气象预警：返回2025年历史内容及科普，未确认当日预警",
+  "stale_reason": "中央气象台每日天气提示：当日正文复核超时；中央气象台海洋天气公报：当日正文复核超时；中央气象台台风快讯：访问超时；中央气象台台风公报：访问超时；中央气象台台风预警：状态复核超时；海南省气象台海洋天气：返回29日13时产品，晚于本轮截止时间；海南市县气象预警：页面为预警科普，未确认当日市县预警",
   "failed_sources": [
-    "中央气象台每日天气提示：页面可访问，但未确认2026-11-27有效正文",
-    "中央气象台天气公报：页面可访问，但未确认2026-11-27有效正文",
-    "中央气象台海洋天气公报：页面可访问，但未确认2026-11-27有效正文",
-    "中央气象台台风快讯：本轮访问超时",
-    "中央气象台台风公报：页面可访问，但未确认2026-11-27有效正文",
-    "中央气象台台风预警：页面可访问，但未确认2026-11-27有效正文",
-    "海南省气象台海洋天气：页面可访问，但未确认2026-11-27有效正文",
-    "海南市县气象预警：返回2025年历史内容及科普，未确认当日预警"
+    "中央气象台每日天气提示：当日正文复核超时",
+    "中央气象台海洋天气公报：当日正文复核超时",
+    "中央气象台台风快讯：访问超时",
+    "中央气象台台风公报：访问超时",
+    "中央气象台台风预警：状态复核超时",
+    "海南省气象台海洋天气：返回29日13时产品，晚于本轮截止时间",
+    "海南市县气象预警：页面为预警科普，未确认当日市县预警"
   ],
-  "note": "天气影响不等同于空域管制；继承的none不能证明27日海南无热带系统影响。hazards为25日旧预报，非今日核验结果。"
+  "note": "天气影响不等同于空域管制；继承的none不能证明29日海南无热带系统影响。hazards为29日天气公报的普通天气风险。"
 }
