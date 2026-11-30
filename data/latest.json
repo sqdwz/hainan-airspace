@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-29 12:05:57",
-  "date": "2026-11-29",
+  "generated_at": "2026-11-30 12:11:28",
+  "date": "2026-11-30",
   "summary": {
     "new": 0,
     "active": 1,
     "upcoming": 0,
     "ended": 11
   },
-  "message": "29日19市县独立有限检索已发出，未确认新增；屯昌孔明灯禁放仍有效（非无人机禁飞）。天气公报已核验，其他关键来源存在缺口，热带系统状态继续stale。28日历史快照缺失，不伪造回填。",
+  "message": "19市县独立有限检索请求已发出，返回结果有限，未确认新增。屯昌孔明灯禁放仍有效（非无人机禁飞）。气象6/8来源核验，热带系统继续stale。",
   "notices": [
     {
       "id": "tunchang-20251231-sky-lantern-001",
@@ -208,7 +208,7 @@
     }
   ],
   "typhoon": {
-    "updated_at": "2026-11-29 12:05:57",
+    "updated_at": "2026-11-30 12:11:28",
     "status": "none",
     "impact_level": "none",
     "affects_hainan": false,
@@ -218,37 +218,39 @@
     "named": false,
     "headline": "热带系统状态待核验，沿用上一轮记录",
     "source_time": "2026-11-25",
-    "forecast_period": "2026-11-29 08:00至2026-12-02 08:00（普通天气公报；热带系统状态仍继承旧记录）",
-    "summary": "热带系统状态沿用旧记录；29日08时天气公报已核验普通风雨风险，其他关键来源未全部核验。",
+    "forecast_period": "2026-11-30 08:00至2026-12-03 08:00（普通天气预报）",
+    "summary": "30日普通天气预报已更新，热带系统状态仍继承旧记录，关键来源未全部核验。",
     "hazards": [
-      "29日08时至30日08时南海东北部和中部部分海域7—8级风、阵风9—10级",
-      "30日08时至12月1日08时海南岛部分地区小到中雨"
+      "30日至12月1日海南岛部分地区小雨",
+      "30日至12月1日南海北部和中西部等海域阵风7级",
+      "12月1日至3日南海东北部阵风8级",
+      "30日至12月3日琼州海峡阵风6—7级"
     ],
     "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
     "sources": [
       {
         "name": "中央气象台每日天气提示",
         "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
-        "ok": false,
-        "note": "当日正文复核超时",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "30日08时正文已核验，未提示海南热带系统",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台天气公报",
         "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
         "ok": true,
-        "note": "29日08时正文已核验：南海东北部和中部部分海域阵风9—10级，30日至12月1日海南部分地区小到中雨",
+        "note": "30日08时正文已核验，海南部分地区小雨",
         "source_error": false,
         "source_unavailable": false
       },
       {
         "name": "中央气象台海洋天气公报",
         "url": "https://www.nmc.cn/f/p-452",
-        "ok": false,
-        "note": "当日正文复核超时",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "30日06时正文已核验，南海部分海域阵风7—8级",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台台风快讯",
@@ -261,49 +263,44 @@
       {
         "name": "中央气象台台风公报",
         "url": "https://www.nmc.cn/publish/typhoon/warning.html",
-        "ok": false,
-        "note": "访问超时",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "页面明确暂无新产品，历史正文可读",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台台风预警",
         "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
-        "ok": false,
-        "note": "状态复核超时",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "页面明确暂无新产品，历史正文可读",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "海南省气象台海洋天气",
         "url": "https://hainan.weather.com.cn/hytq/index.shtml",
-        "ok": false,
-        "note": "返回29日13时产品，晚于本轮截止时间",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "30日05时海峡及07时港口、渔场预报已核验；13时产品未采用",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "海南市县气象预警",
         "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
         "ok": false,
-        "note": "页面为预警科普，未确认当日市县预警",
+        "note": "预警科普及2025年历史数据，未确认当日预警",
         "source_error": true,
         "source_unavailable": true
       }
     ],
     "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
     "stale": true,
-    "stale_reason": "中央气象台每日天气提示：当日正文复核超时；中央气象台海洋天气公报：当日正文复核超时；中央气象台台风快讯：访问超时；中央气象台台风公报：访问超时；中央气象台台风预警：状态复核超时；海南省气象台海洋天气：返回29日13时产品，晚于本轮截止时间；海南市县气象预警：页面为预警科普，未确认当日市县预警",
+    "stale_reason": "中央气象台台风快讯：访问超时；海南市县气象预警：预警科普及2025年历史数据，未确认当日预警",
     "failed_sources": [
-      "中央气象台每日天气提示：当日正文复核超时",
-      "中央气象台海洋天气公报：当日正文复核超时",
       "中央气象台台风快讯：访问超时",
-      "中央气象台台风公报：访问超时",
-      "中央气象台台风预警：状态复核超时",
-      "海南省气象台海洋天气：返回29日13时产品，晚于本轮截止时间",
-      "海南市县气象预警：页面为预警科普，未确认当日市县预警"
+      "海南市县气象预警：预警科普及2025年历史数据，未确认当日预警"
     ],
-    "note": "天气影响不等同于空域管制；继承的none不能证明29日海南无热带系统影响。hazards为29日天气公报的普通天气风险。"
+    "note": "天气影响不等同于空域管制；继承的none不能证明今日无热带系统影响。hazards为普通天气风险。"
   },
   "sources": [
     {
@@ -313,7 +310,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "检索返回11月16日已归档公告，未确认新增"
+      "note": "返回11月16日已归档公告，未确认新增"
     },
     {
       "name": "三亚市县禁飞及空域公告公开检索",
@@ -322,7 +319,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "三沙市县禁飞及空域公告公开检索",
@@ -331,7 +328,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "儋州市县禁飞及空域公告公开检索",
@@ -340,7 +337,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "五指山市县禁飞及空域公告公开检索",
@@ -349,7 +346,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "琼海市县禁飞及空域公告公开检索",
@@ -358,7 +355,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "文昌市县禁飞及空域公告公开检索",
@@ -367,7 +364,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "万宁市县禁飞及空域公告公开检索",
@@ -376,7 +373,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "东方市县禁飞及空域公告公开检索",
@@ -385,7 +382,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "定安市县禁飞及空域公告公开检索",
@@ -394,7 +391,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "屯昌市县禁飞及空域公告公开检索",
@@ -403,7 +400,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "澄迈市县禁飞及空域公告公开检索",
@@ -412,7 +409,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "临高市县禁飞及空域公告公开检索",
@@ -421,7 +418,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "白沙市县禁飞及空域公告公开检索",
@@ -430,7 +427,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "昌江市县禁飞及空域公告公开检索",
@@ -439,7 +436,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "乐东市县禁飞及空域公告公开检索",
@@ -448,7 +445,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "陵水市县禁飞及空域公告公开检索",
@@ -457,7 +454,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "保亭市县禁飞及空域公告公开检索",
@@ -466,7 +463,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "琼中市县禁飞及空域公告公开检索",
@@ -475,37 +472,37 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立检索已发出，未取得本地区当期可核验公告，未穷尽官方栏目"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "省域民航、机场、公安组合检索",
       "ok": false,
       "source_unavailable": true,
-      "note": "本轮省域组合检索未确认新增，未完成逐站核验"
+      "note": "检索请求已发出，返回结果有限，未完成官方逐站核验"
     },
     {
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
-      "ok": false,
-      "note": "当日正文复核超时",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "30日08时正文已核验，未提示海南热带系统",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
       "ok": true,
-      "note": "29日08时正文已核验：南海东北部和中部部分海域阵风9—10级，30日至12月1日海南部分地区小到中雨",
+      "note": "30日08时正文已核验，海南部分地区小雨",
       "source_error": false,
       "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
       "url": "https://www.nmc.cn/f/p-452",
-      "ok": false,
-      "note": "当日正文复核超时",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "30日06时正文已核验，南海部分海域阵风7—8级",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风快讯",
@@ -518,32 +515,32 @@
     {
       "name": "中央气象台台风公报",
       "url": "https://www.nmc.cn/publish/typhoon/warning.html",
-      "ok": false,
-      "note": "访问超时",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "页面明确暂无新产品，历史正文可读",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
-      "ok": false,
-      "note": "状态复核超时",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "页面明确暂无新产品，历史正文可读",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
-      "ok": false,
-      "note": "返回29日13时产品，晚于本轮截止时间",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "30日05时海峡及07时港口、渔场预报已核验；13时产品未采用",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "页面为预警科普，未确认当日市县预警",
+      "note": "预警科普及2025年历史数据，未确认当日预警",
       "source_error": true,
       "source_unavailable": true
     }
