@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 12:08:51",
+  "updated_at": "2026-12-07 12:06:42",
   "notices": [
     {
       "id": "tunchang-20251231-sky-lantern-001",
@@ -42,8 +42,8 @@
       "end_time": "2027-05-31T23:59:59+08:00",
       "time_text": "2026-12-01至2027-05-31（自然日）",
       "status": "active",
-      "is_new_today": true,
-      "is_new_scan": true,
+      "is_new_today": false,
+      "is_new_scan": false,
       "summary": "三府〔2026〕214号，重点管控区域禁止燃放孔明灯等野外用火；2027年3月1日至5月31日为高火险期。非无人机禁飞。",
       "brief": "三亚森林防火期重点区域孔明灯禁放（非无人机禁飞）",
       "url": "https://www.sanya.gov.cn/sanyasite/szfwjxx/202611/6317b91d3d02452588055faf88e7a41b.shtml",

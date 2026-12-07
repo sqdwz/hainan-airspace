@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03 12:08:51",
+  "updated_at": "2026-12-07 12:06:42",
   "status": "none",
   "impact_level": "none",
   "affects_hainan": false,
@@ -7,15 +7,15 @@
   "system_type": null,
   "name": null,
   "named": false,
-  "headline": "热带系统状态待核验，旧预报已到期",
+  "headline": "热带系统状态待核验，普通海洋天气已更新",
   "source_time": "2026-11-25",
-  "forecast_period": "2026-11-30 08:00至2026-12-03 08:00（普通天气预报）",
-  "summary": "保留上一轮热带系统状态；今日风险未核验。",
+  "forecast_period": "2026-12-07 07:00至2026-12-10 08:00（海南24/48小时及中央海洋预报）",
+  "summary": "热带系统沿用上一轮状态；已核验普通海洋天气风险。",
   "hazards": [
-    "30日至12月1日海南岛部分地区小雨",
-    "30日至12月1日南海北部和中西部等海域阵风7级",
-    "12月1日至3日南海东北部阵风8级",
-    "30日至12月3日琼州海峡阵风6—7级"
+    "海南岛东部沿海小雨转雷阵雨，阵风6级",
+    "琼州海峡小雨、阵风6级",
+    "西沙、南沙雷阵雨",
+    "12月9日08时至10日08时北部湾、南海东北部阵风7级"
   ],
   "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
   "sources": [
@@ -23,79 +23,74 @@
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
       "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
+      "note": "访问失败",
       "source_error": true,
       "source_unavailable": true
     },
     {
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "12月7日天气公报正文已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
       "url": "https://www.nmc.cn/f/p-452",
-      "ok": false,
-      "note": "页面访问失败",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "12月7日06时海洋公报已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风快讯",
       "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
       "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
+      "note": "访问失败",
       "source_error": true,
       "source_unavailable": true
     },
     {
       "name": "中央气象台台风公报",
       "url": "https://www.nmc.cn/publish/typhoon/warning.html",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "页面明确暂无新产品",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "页面明确暂无新产品",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "12月7日07时海南省气象台海洋预报已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "返回2025年历史数据，未确认当日预警",
+      "note": "返回2025年历史数据",
       "source_error": true,
       "source_unavailable": true
     }
   ],
   "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
   "stale": true,
-  "stale_reason": "8项气象来源未完成有效内容核验；旧预报已于12月3日08时到期",
+  "stale_reason": "每日天气提示、台风快讯及市县预警未核验；热带系统状态沿用，普通天气已更新",
   "failed_sources": [
-    "中央气象台每日天气提示：页面返回但未确认当日有效正文或状态",
-    "中央气象台天气公报：页面返回但未确认当日有效正文或状态",
-    "中央气象台海洋天气公报：页面访问失败",
-    "中央气象台台风快讯：页面返回但未确认当日有效正文或状态",
-    "中央气象台台风公报：页面返回但未确认当日有效正文或状态",
-    "中央气象台台风预警：页面返回但未确认当日有效正文或状态",
-    "海南省气象台海洋天气：页面返回但未确认当日有效正文或状态",
-    "海南市县气象预警：返回2025年历史数据，未确认当日预警"
+    "中央气象台每日天气提示：访问失败",
+    "中央气象台台风快讯：访问失败",
+    "海南市县气象预警：返回2025年历史数据"
   ],
-  "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；旧hazards及forecast_period仅为历史记录，已过期。"
+  "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；海域风力不代表陆地作业点风速。"
 }

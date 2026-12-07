@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03 12:08:51",
-  "date": "2026-12-03",
+  "generated_at": "2026-12-07 12:06:42",
+  "date": "2026-12-07",
   "summary": {
-    "new": 1,
+    "new": 0,
     "active": 2,
     "upcoming": 0,
     "ended": 0
   },
-  "message": "有限公开巡检；三亚孔明灯禁放补录（非无人机禁飞）。天气旧预报到期，关键来源未核验。12月2日历史文件缺失，不伪造回填。",
+  "message": "19市县独立检索请求已发出，返回有限；未确认新增，沿用两条有效空飘物公告。三亚2024年机场空飘物通告待核验。天气普通风险已更新，热带状态沿用。上次日报12月3日；不伪造缺日快照。",
   "notices": [
     {
       "id": "tunchang-20251231-sky-lantern-001",
@@ -50,8 +50,8 @@
       "end_time": "2027-05-31T23:59:59+08:00",
       "time_text": "2026-12-01至2027-05-31（自然日）",
       "status": "active",
-      "is_new_today": true,
-      "is_new_scan": true,
+      "is_new_today": false,
+      "is_new_scan": false,
       "summary": "三府〔2026〕214号，重点管控区域禁止燃放孔明灯等野外用火；2027年3月1日至5月31日为高火险期。非无人机禁飞。",
       "brief": "三亚森林防火期重点区域孔明灯禁放（非无人机禁飞）",
       "url": "https://www.sanya.gov.cn/sanyasite/szfwjxx/202611/6317b91d3d02452588055faf88e7a41b.shtml",
@@ -238,7 +238,7 @@
     }
   ],
   "typhoon": {
-    "updated_at": "2026-12-03 12:08:51",
+    "updated_at": "2026-12-07 12:06:42",
     "status": "none",
     "impact_level": "none",
     "affects_hainan": false,
@@ -246,15 +246,15 @@
     "system_type": null,
     "name": null,
     "named": false,
-    "headline": "热带系统状态待核验，旧预报已到期",
+    "headline": "热带系统状态待核验，普通海洋天气已更新",
     "source_time": "2026-11-25",
-    "forecast_period": "2026-11-30 08:00至2026-12-03 08:00（普通天气预报）",
-    "summary": "保留上一轮热带系统状态；今日风险未核验。",
+    "forecast_period": "2026-12-07 07:00至2026-12-10 08:00（海南24/48小时及中央海洋预报）",
+    "summary": "热带系统沿用上一轮状态；已核验普通海洋天气风险。",
     "hazards": [
-      "30日至12月1日海南岛部分地区小雨",
-      "30日至12月1日南海北部和中西部等海域阵风7级",
-      "12月1日至3日南海东北部阵风8级",
-      "30日至12月3日琼州海峡阵风6—7级"
+      "海南岛东部沿海小雨转雷阵雨，阵风6级",
+      "琼州海峡小雨、阵风6级",
+      "西沙、南沙雷阵雨",
+      "12月9日08时至10日08时北部湾、南海东北部阵风7级"
     ],
     "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
     "sources": [
@@ -262,81 +262,76 @@
         "name": "中央气象台每日天气提示",
         "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
         "ok": false,
-        "note": "页面返回但未确认当日有效正文或状态",
+        "note": "访问失败",
         "source_error": true,
         "source_unavailable": true
       },
       {
         "name": "中央气象台天气公报",
         "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-        "ok": false,
-        "note": "页面返回但未确认当日有效正文或状态",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "12月7日天气公报正文已核验",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台海洋天气公报",
         "url": "https://www.nmc.cn/f/p-452",
-        "ok": false,
-        "note": "页面访问失败",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "12月7日06时海洋公报已核验",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台台风快讯",
         "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
         "ok": false,
-        "note": "页面返回但未确认当日有效正文或状态",
+        "note": "访问失败",
         "source_error": true,
         "source_unavailable": true
       },
       {
         "name": "中央气象台台风公报",
         "url": "https://www.nmc.cn/publish/typhoon/warning.html",
-        "ok": false,
-        "note": "页面返回但未确认当日有效正文或状态",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "页面明确暂无新产品",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台台风预警",
         "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
-        "ok": false,
-        "note": "页面返回但未确认当日有效正文或状态",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "页面明确暂无新产品",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "海南省气象台海洋天气",
         "url": "https://hainan.weather.com.cn/hytq/index.shtml",
-        "ok": false,
-        "note": "页面返回但未确认当日有效正文或状态",
-        "source_error": true,
-        "source_unavailable": true
+        "ok": true,
+        "note": "12月7日07时海南省气象台海洋预报已核验",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "海南市县气象预警",
         "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
         "ok": false,
-        "note": "返回2025年历史数据，未确认当日预警",
+        "note": "返回2025年历史数据",
         "source_error": true,
         "source_unavailable": true
       }
     ],
     "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
     "stale": true,
-    "stale_reason": "8项气象来源未完成有效内容核验；旧预报已于12月3日08时到期",
+    "stale_reason": "每日天气提示、台风快讯及市县预警未核验；热带系统状态沿用，普通天气已更新",
     "failed_sources": [
-      "中央气象台每日天气提示：页面返回但未确认当日有效正文或状态",
-      "中央气象台天气公报：页面返回但未确认当日有效正文或状态",
-      "中央气象台海洋天气公报：页面访问失败",
-      "中央气象台台风快讯：页面返回但未确认当日有效正文或状态",
-      "中央气象台台风公报：页面返回但未确认当日有效正文或状态",
-      "中央气象台台风预警：页面返回但未确认当日有效正文或状态",
-      "海南省气象台海洋天气：页面返回但未确认当日有效正文或状态",
-      "海南市县气象预警：返回2025年历史数据，未确认当日预警"
+      "中央气象台每日天气提示：访问失败",
+      "中央气象台台风快讯：访问失败",
+      "海南市县气象预警：返回2025年历史数据"
     ],
-    "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；旧hazards及forecast_period仅为历史记录，已过期。"
+    "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；海域风力不代表陆地作业点风速。"
   },
   "sources": [
     {
@@ -346,16 +341,16 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "三亚市县禁飞及空域公告公开检索",
       "region": "三亚",
-      "ok": true,
+      "ok": false,
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
-      "source_unavailable": false,
-      "note": "复核森林防火公告官方正文"
+      "source_unavailable": true,
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "三沙市县禁飞及空域公告公开检索",
@@ -364,7 +359,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "儋州市县禁飞及空域公告公开检索",
@@ -373,7 +368,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "五指山市县禁飞及空域公告公开检索",
@@ -382,7 +377,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "琼海市县禁飞及空域公告公开检索",
@@ -391,7 +386,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "文昌市县禁飞及空域公告公开检索",
@@ -400,7 +395,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "万宁市县禁飞及空域公告公开检索",
@@ -409,7 +404,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "东方市县禁飞及空域公告公开检索",
@@ -418,7 +413,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "定安市县禁飞及空域公告公开检索",
@@ -427,7 +422,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "屯昌市县禁飞及空域公告公开检索",
@@ -436,7 +431,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "澄迈市县禁飞及空域公告公开检索",
@@ -445,7 +440,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "临高市县禁飞及空域公告公开检索",
@@ -454,7 +449,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "白沙市县禁飞及空域公告公开检索",
@@ -463,7 +458,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "昌江市县禁飞及空域公告公开检索",
@@ -472,7 +467,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "乐东市县禁飞及空域公告公开检索",
@@ -481,7 +476,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "陵水市县禁飞及空域公告公开检索",
@@ -490,7 +485,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "保亭市县禁飞及空域公告公开检索",
@@ -499,7 +494,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "琼中市县禁飞及空域公告公开检索",
@@ -508,75 +503,75 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "独立关键词检索已发出，未取得可核验当期公告；未穷尽官方栏目"
+      "note": "已发出独立关键词检索，批量返回有限，未取得当期可独立核验新增公告；未穷尽官方栏目"
     },
     {
       "name": "省域民航、机场、公安组合检索",
       "ok": false,
       "source_unavailable": true,
-      "note": "有限检索，未完成官方逐站核验"
+      "note": "有限检索；三亚2024年机场空飘物通告现行效力待核验"
     },
     {
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
       "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
+      "note": "访问失败",
       "source_error": true,
       "source_unavailable": true
     },
     {
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "12月7日天气公报正文已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
       "url": "https://www.nmc.cn/f/p-452",
-      "ok": false,
-      "note": "页面访问失败",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "12月7日06时海洋公报已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风快讯",
       "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
       "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
+      "note": "访问失败",
       "source_error": true,
       "source_unavailable": true
     },
     {
       "name": "中央气象台台风公报",
       "url": "https://www.nmc.cn/publish/typhoon/warning.html",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "页面明确暂无新产品",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "页面明确暂无新产品",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
-      "ok": false,
-      "note": "页面返回但未确认当日有效正文或状态",
-      "source_error": true,
-      "source_unavailable": true
+      "ok": true,
+      "note": "12月7日07时海南省气象台海洋预报已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "返回2025年历史数据，未确认当日预警",
+      "note": "返回2025年历史数据",
       "source_error": true,
       "source_unavailable": true
     }
