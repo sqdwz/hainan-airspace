@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 12:06:42",
+  "updated_at": "2026-12-15 12:07:07",
   "status": "none",
   "impact_level": "none",
   "affects_hainan": false,
@@ -7,15 +7,15 @@
   "system_type": null,
   "name": null,
   "named": false,
-  "headline": "热带系统状态待核验，普通海洋天气已更新",
+  "headline": "热带系统待核验，海洋天气已更新",
   "source_time": "2026-11-25",
-  "forecast_period": "2026-12-07 07:00至2026-12-10 08:00（海南24/48小时及中央海洋预报）",
-  "summary": "热带系统沿用上一轮状态；已核验普通海洋天气风险。",
+  "forecast_period": "2026-12-15 08:00至2026-12-18 08:00（中央海洋公报；海南港口预报为15日07时发布）",
+  "summary": "热带系统状态沿用，普通海洋天气已核验更新。",
   "hazards": [
-    "海南岛东部沿海小雨转雷阵雨，阵风6级",
-    "琼州海峡小雨、阵风6级",
-    "西沙、南沙雷阵雨",
-    "12月9日08时至10日08时北部湾、南海东北部阵风7级"
+    "15日至16日琼州海峡及北部湾阵风7级",
+    "16日至18日北部湾及南海西北部阵风7级",
+    "南海东北部阵风8至9级",
+    "海南省气象台15日07时预报：潭门港小雨转大雨，马村港中雨转多云"
   ],
   "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
   "sources": [
@@ -23,7 +23,7 @@
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
       "ok": false,
-      "note": "访问失败",
+      "note": "未确认当日正文",
       "source_error": true,
       "source_unavailable": true
     },
@@ -31,15 +31,15 @@
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
       "ok": true,
-      "note": "12月7日天气公报正文已核验",
+      "note": "12月15日06时正文",
       "source_error": false,
       "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
-      "url": "https://www.nmc.cn/f/p-452",
+      "url": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261215_4229855.html",
       "ok": true,
-      "note": "12月7日06时海洋公报已核验",
+      "note": "12月15日06时交通运输部转载中央气象台公报",
       "source_error": false,
       "source_unavailable": false
     },
@@ -47,7 +47,7 @@
       "name": "中央气象台台风快讯",
       "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
       "ok": false,
-      "note": "访问失败",
+      "note": "当前系统状态未确认",
       "source_error": true,
       "source_unavailable": true
     },
@@ -71,7 +71,7 @@
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
       "ok": true,
-      "note": "12月7日07时海南省气象台海洋预报已核验",
+      "note": "12月15日07时预报",
       "source_error": false,
       "source_unavailable": false
     },
@@ -79,18 +79,18 @@
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "返回2025年历史数据",
+      "note": "页面含2025年历史数据，当前预警未确认",
       "source_error": true,
       "source_unavailable": true
     }
   ],
   "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
   "stale": true,
-  "stale_reason": "每日天气提示、台风快讯及市县预警未核验；热带系统状态沿用，普通天气已更新",
+  "stale_reason": "每日提示、台风快讯及市县预警未完成核验，热带系统状态继承",
   "failed_sources": [
-    "中央气象台每日天气提示：访问失败",
-    "中央气象台台风快讯：访问失败",
-    "海南市县气象预警：返回2025年历史数据"
+    "中央气象台每日天气提示：未确认当日正文",
+    "中央气象台台风快讯：当前系统状态未确认",
+    "海南市县气象预警：页面含2025年历史数据，当前预警未确认"
   ],
   "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；海域风力不代表陆地作业点风速。"
 }
