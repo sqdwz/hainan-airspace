@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16 12:14:11",
+  "updated_at": "2026-12-18 12:10:00",
   "status": "none",
   "impact_level": "none",
   "affects_hainan": false,
@@ -7,15 +7,15 @@
   "system_type": null,
   "name": null,
   "named": false,
-  "headline": "热带系统待核验，海洋天气更新至16日",
+  "headline": "热带系统待核验，19日起海上风力增强",
   "source_time": "2026-11-25",
-  "forecast_period": "2026-12-16 08:00至2026-12-19 08:00",
-  "summary": "热带系统状态继承；16日海洋及海南港口预报已核验。",
+  "forecast_period": "2026-12-18 08:00至2026-12-21 08:00",
+  "summary": "热带系统状态继承；18日海洋天气及琼州海峡预报已核验。",
   "hazards": [
-    "16日至18日北部湾、南海西北部阵风7级，南海东北部阵风8级",
-    "18日至19日南海北部阵风7级",
-    "16日至19日琼州海峡阵风6至7级，短时小阵雨",
-    "16日07时海南港口预报：海口秀英港中雨，马村港小雨，阵风最高6级"
+    "18日至19日北部湾及南海北部阵风7级",
+    "19日至21日北部湾及南海北部阵风8级",
+    "琼州海峡19日11时前阵风6至7级，之后至21日08时阵风7至8级，小到中雨，通航气象条件很差",
+    "18日至19日海南岛北部部分地区中雨"
   ],
   "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
   "sources": [
@@ -23,7 +23,7 @@
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
       "ok": false,
-      "note": "未确认16日正文",
+      "note": "未确认18日正文",
       "source_error": true,
       "source_unavailable": true
     },
@@ -31,15 +31,15 @@
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
       "ok": true,
-      "note": "16日06时天气公报正文",
+      "note": "18日06时天气公报，海南北部部分地区中雨",
       "source_error": false,
       "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
-      "url": "https://www.mot.gov.cn/fuwu/yujingtishi/haiyangtianqigb/202612/t20261216_4229929.html",
+      "url": "https://m.nmc.cn/publish/marine/forecast.htm",
       "ok": true,
-      "note": "16日06时中央气象台公报，交通运输部转载",
+      "note": "18日06时海洋天气公报",
       "source_error": false,
       "source_unavailable": false
     },
@@ -55,7 +55,7 @@
       "name": "中央气象台台风公报",
       "url": "https://www.nmc.cn/publish/typhoon/warning.html",
       "ok": true,
-      "note": "页面明确暂无新产品",
+      "note": "暂无新产品",
       "source_error": false,
       "source_unavailable": false
     },
@@ -63,7 +63,7 @@
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
       "ok": true,
-      "note": "页面明确暂无新产品",
+      "note": "暂无新产品",
       "source_error": false,
       "source_unavailable": false
     },
@@ -71,7 +71,7 @@
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
       "ok": true,
-      "note": "16日07时港口及05时琼州海峡预报",
+      "note": "18日05时琼州海峡预报",
       "source_error": false,
       "source_unavailable": false
     },
@@ -79,7 +79,7 @@
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "未确认当日市县预警",
+      "note": "未确认当日预警；另取得18日05:30城市预报",
       "source_error": true,
       "source_unavailable": true
     }
@@ -88,8 +88,8 @@
   "stale": true,
   "stale_reason": "每日天气提示及市县预警未确认当日有效正文，热带系统状态继承",
   "failed_sources": [
-    "中央气象台每日天气提示：未确认16日正文",
-    "海南市县气象预警：未确认当日市县预警"
+    "中央气象台每日天气提示：未确认18日正文",
+    "海南市县气象预警：未确认当日预警；另取得18日05:30城市预报"
   ],
   "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；海域风力不代表陆地作业点风速。"
 }
