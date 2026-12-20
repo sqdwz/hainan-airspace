@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19 12:05:59",
+  "updated_at": "2026-12-20 12:06:27",
   "status": "none",
   "impact_level": "none",
   "affects_hainan": false,
@@ -7,14 +7,13 @@
   "system_type": null,
   "name": null,
   "named": false,
-  "headline": "热带系统待核验，冷空气海上大风",
+  "headline": "热带系统待核验，琼州海峡大风",
   "source_time": "2026-11-25",
-  "forecast_period": "2026-12-19 08:00至2026-12-22 08:00",
-  "summary": "19日天气公报及海南海洋天气已核验，热带状态继承。",
+  "forecast_period": "2026-12-20 05:00至2026-12-23 08:00（琼州海峡）",
+  "summary": "20日海南省气象台琼州海峡预报已核验；热带状态继承。",
   "hazards": [
-    "19日至20日南海大部及北部湾阵风9级，北部湾局部10级",
-    "琼州海峡19日11时至21日08时阵风7至8级，小到中雨，通航气象条件较差",
-    "20日至21日海南岛部分地区小雨"
+    "20日05时至21日11时琼州海峡小雨、阵风7至8级、浪高1.5至2.5米",
+    "21日11时至23日08时琼州海峡小雨、阵风6至7级、浪高1至2米"
   ],
   "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
   "sources": [
@@ -29,10 +28,10 @@
     {
       "name": "中央气象台天气公报",
       "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-      "ok": true,
-      "note": "19日08时公报已核验",
-      "source_error": false,
-      "source_unavailable": false
+      "ok": false,
+      "note": "访问失败",
+      "source_error": true,
+      "source_unavailable": true
     },
     {
       "name": "中央气象台海洋天气公报",
@@ -45,10 +44,10 @@
     {
       "name": "中央气象台台风快讯",
       "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
-      "ok": true,
-      "note": "页面明确当前无台风",
-      "source_error": false,
-      "source_unavailable": false
+      "ok": false,
+      "note": "页面显示当前无台风，但最后产品为11月11日，时效不能完全确认",
+      "source_error": true,
+      "source_unavailable": true
     },
     {
       "name": "中央气象台台风公报",
@@ -62,7 +61,7 @@
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
       "ok": false,
-      "note": "访问失败",
+      "note": "页面返回但产品状态未确认",
       "source_error": true,
       "source_unavailable": true
     },
@@ -70,7 +69,7 @@
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
       "ok": true,
-      "note": "19日05时及07时预报已核验",
+      "note": "20日05时琼州海峡预报已核验",
       "source_error": false,
       "source_unavailable": false
     },
@@ -85,12 +84,14 @@
   ],
   "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
   "stale": true,
-  "stale_reason": "五项关键气象源未确认，热带状态继承",
+  "stale_reason": "七项关键来源未确认当日有效内容，保留热带状态",
   "failed_sources": [
     "中央气象台每日天气提示：当日正文未确认",
+    "中央气象台天气公报：访问失败",
     "中央气象台海洋天气公报：当日正文未确认",
+    "中央气象台台风快讯：页面显示当前无台风，但最后产品为11月11日，时效不能完全确认",
     "中央气象台台风公报：访问失败",
-    "中央气象台台风预警：访问失败",
+    "中央气象台台风预警：页面返回但产品状态未确认",
     "海南市县气象预警：当日预警未确认"
   ],
   "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；海域风力不代表陆地作业点风速。"
