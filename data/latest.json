@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20 12:06:27",
-  "date": "2026-12-20",
+  "generated_at": "2026-12-22 12:07:08",
+  "date": "2026-12-22",
   "summary": {
     "new": 0,
-    "active": 3,
+    "active": 2,
     "upcoming": 0,
-    "ended": 0
+    "ended": 12
   },
-  "message": "文昌禁飞仍有效；儋州赛事管控按所述时段已开始，仍待核验。19市县独立检索返回有限，未确认新增入库，不代表全省无新增。热带状态继承，20日琼州海峡天气更新。",
+  "message": "有限巡检未确认新增；文昌原公告到期归档，儋州所述期限已过但来源待核验；热带状态继承。21日历史快照未确认，不补造。",
   "notices": [
     {
       "id": "tunchang-20251231-sky-lantern-001",
@@ -70,6 +70,38 @@
       "verification_note": "12月2日巡检已发现但未入库，12月3日复核官方正文；成文11月14日，公开11月18日。当前、年度归档及最近有效日报未见重复；未穷尽全部历史快照。"
     },
     {
+      "id": "danzhou-20261218-marathon-001",
+      "title": "儋州市人民政府关于2026海南儋州马拉松赛期间“低慢小”航空器实施临时管控的通告",
+      "publisher": "儋州市人民政府",
+      "publish_date": "2026-12-18",
+      "area": "洋浦赛事赛道中心线两侧1000米及滨海文化广场起终点半径1000米空域和对应地面、赛事功能区",
+      "start_time": "2026-12-20T04:30:00+08:00",
+      "end_time": "2026-12-20T16:00:00+08:00",
+      "status": "pending",
+      "brief": "儋州马拉松临时管控，确需飞行者19日18时前办理申请",
+      "primary_url": "https://weibo.com/2/detail/5377537949827870",
+      "source_type": "pending",
+      "source_label": "待核验",
+      "verification_note": "20日再次取得政府署名微博正文，按所述时段已开始；官方站原文及账号认证仍未独立核验，保留pending。 22日所述期限已过，来源仍待核验，不计入有效公告。",
+      "summary": "禁止未经批准的无人机等低慢小航空器飞行及空飘物施放，禁止携带相关器材进入管控区域；确需飞行须按公告审批。",
+      "origin_publisher": "儋州市人民政府",
+      "url": "https://weibo.com/2/detail/5377537949827870",
+      "first_seen": "2026-12-19",
+      "is_new_today": false,
+      "is_new_scan": false,
+      "time_text": "2026-12-20T04:30:00+08:00 至 2026-12-20T16:00:00+08:00",
+      "links": [
+        {
+          "name": "待核验",
+          "url": "https://weibo.com/2/detail/5377537949827870",
+          "type": "pending",
+          "rank": 1
+        }
+      ]
+    }
+  ],
+  "ended_recent": [
+    {
       "id": "wenchang-20261217-001",
       "title": "文昌市人民政府关于在12月中下旬特定时间禁止小型航空器和空飘物飞行活动的通告",
       "publisher": "文昌市人民政府",
@@ -77,7 +109,7 @@
       "area": "龙楼镇、东郊镇、文教镇全域；其他区域限制影响飞行安全的空飘物",
       "start_time": "2026-12-18T08:00:00+08:00",
       "end_time": "2026-12-21T10:00:00+08:00",
-      "status": "active",
+      "status": "ended",
       "brief": "文昌三镇临时禁飞，应急作业须审批及报备",
       "primary_url": "https://www.hndnews.com/p/767642.html",
       "source_type": "media_repost",
@@ -99,38 +131,6 @@
         }
       ]
     },
-    {
-      "id": "danzhou-20261218-marathon-001",
-      "title": "儋州市人民政府关于2026海南儋州马拉松赛期间“低慢小”航空器实施临时管控的通告",
-      "publisher": "儋州市人民政府",
-      "publish_date": "2026-12-18",
-      "area": "洋浦赛事赛道中心线两侧1000米及滨海文化广场起终点半径1000米空域和对应地面、赛事功能区",
-      "start_time": "2026-12-20T04:30:00+08:00",
-      "end_time": "2026-12-20T16:00:00+08:00",
-      "status": "pending",
-      "brief": "儋州马拉松临时管控，确需飞行者19日18时前办理申请",
-      "primary_url": "https://weibo.com/2/detail/5377537949827870",
-      "source_type": "pending",
-      "source_label": "待核验",
-      "verification_note": "20日再次取得政府署名微博正文，按所述时段已开始；官方站原文及账号认证仍未独立核验，保留pending。",
-      "summary": "禁止未经批准的无人机等低慢小航空器飞行及空飘物施放，禁止携带相关器材进入管控区域；确需飞行须按公告审批。",
-      "origin_publisher": "儋州市人民政府",
-      "url": "https://weibo.com/2/detail/5377537949827870",
-      "first_seen": "2026-12-19",
-      "is_new_today": false,
-      "is_new_scan": false,
-      "time_text": "2026-12-20T04:30:00+08:00 至 2026-12-20T16:00:00+08:00",
-      "links": [
-        {
-          "name": "待核验",
-          "url": "https://weibo.com/2/detail/5377537949827870",
-          "type": "pending",
-          "rank": 1
-        }
-      ]
-    }
-  ],
-  "ended_recent": [
     {
       "id": "wenchang-20261116-001",
       "title": "文昌市人民政府关于在11月特定时间禁止小型航空器和空飘物飞行活动的通告",
@@ -298,7 +298,7 @@
     }
   ],
   "typhoon": {
-    "updated_at": "2026-12-20 12:06:27",
+    "updated_at": "2026-12-22 12:07:08",
     "status": "none",
     "impact_level": "none",
     "affects_hainan": false,
@@ -306,13 +306,14 @@
     "system_type": null,
     "name": null,
     "named": false,
-    "headline": "热带系统待核验，琼州海峡大风",
+    "headline": "热带系统待核验，南海大风",
     "source_time": "2026-11-25",
-    "forecast_period": "2026-12-20 05:00至2026-12-23 08:00（琼州海峡）",
-    "summary": "20日海南省气象台琼州海峡预报已核验；热带状态继承。",
+    "forecast_period": "2026-12-22 08:00至2026-12-25 08:00",
+    "summary": "22日中央气象台天气及海洋公报、海南海洋天气已核验；热带状态继承。",
     "hazards": [
-      "20日05时至21日11时琼州海峡小雨、阵风7至8级、浪高1.5至2.5米",
-      "21日11时至23日08时琼州海峡小雨、阵风6至7级、浪高1至2米"
+      "22日至23日南海东北部和西南部阵风8至9级",
+      "琼州海峡小雨、阵风6至7级",
+      "23日起寒潮，24日至25日北部湾及南海西北部阵风7级"
     ],
     "source_url": "https://www.nmc.cn/publish/weatherperday/index.htm",
     "sources": [
@@ -320,31 +321,31 @@
         "name": "中央气象台每日天气提示",
         "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
         "ok": false,
-        "note": "当日正文未确认",
+        "note": "22日有效产品状态未确认",
         "source_error": true,
         "source_unavailable": true
       },
       {
         "name": "中央气象台天气公报",
-        "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-        "ok": false,
-        "note": "访问失败",
-        "source_error": true,
-        "source_unavailable": true
+        "url": "https://m.nmc.cn/publish/weather-bulletin/index.htm",
+        "ok": true,
+        "note": "22日08时公报已核验，23日起寒潮",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台海洋天气公报",
-        "url": "https://m.nmc.cn/publish/marine/forecast.htm",
-        "ok": false,
-        "note": "当日正文未确认",
-        "source_error": true,
-        "source_unavailable": true
+        "url": "https://www.nmc.cn/f/p-452",
+        "ok": true,
+        "note": "22日06时公报已核验",
+        "source_error": false,
+        "source_unavailable": false
       },
       {
         "name": "中央气象台台风快讯",
         "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
         "ok": false,
-        "note": "页面显示当前无台风，但最后产品为11月11日，时效不能完全确认",
+        "note": "页面显示无台风，最后产品11月11日，时效待确认",
         "source_error": true,
         "source_unavailable": true
       },
@@ -352,7 +353,7 @@
         "name": "中央气象台台风公报",
         "url": "https://www.nmc.cn/publish/typhoon/warning.html",
         "ok": false,
-        "note": "访问失败",
+        "note": "22日有效产品状态未确认",
         "source_error": true,
         "source_unavailable": true
       },
@@ -360,7 +361,7 @@
         "name": "中央气象台台风预警",
         "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
         "ok": false,
-        "note": "页面返回但产品状态未确认",
+        "note": "22日有效产品状态未确认",
         "source_error": true,
         "source_unavailable": true
       },
@@ -368,7 +369,7 @@
         "name": "海南省气象台海洋天气",
         "url": "https://hainan.weather.com.cn/hytq/index.shtml",
         "ok": true,
-        "note": "20日05时琼州海峡预报已核验",
+        "note": "22日07时预报已核验",
         "source_error": false,
         "source_unavailable": false
       },
@@ -376,22 +377,20 @@
         "name": "海南市县气象预警",
         "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
         "ok": false,
-        "note": "当日预警未确认",
+        "note": "22日有效产品状态未确认",
         "source_error": true,
         "source_unavailable": true
       }
     ],
     "publisher": "中央气象台 / 中国气象局公共气象服务 / 海南省气象台",
     "stale": true,
-    "stale_reason": "七项关键来源未确认当日有效内容，保留热带状态",
+    "stale_reason": "五项关键来源未确认当日有效产品，继承热带状态",
     "failed_sources": [
-      "中央气象台每日天气提示：当日正文未确认",
-      "中央气象台天气公报：访问失败",
-      "中央气象台海洋天气公报：当日正文未确认",
-      "中央气象台台风快讯：页面显示当前无台风，但最后产品为11月11日，时效不能完全确认",
-      "中央气象台台风公报：访问失败",
-      "中央气象台台风预警：页面返回但产品状态未确认",
-      "海南市县气象预警：当日预警未确认"
+      "中央气象台每日天气提示：22日有效产品状态未确认",
+      "中央气象台台风快讯：页面显示无台风，最后产品11月11日，时效待确认",
+      "中央气象台台风公报：22日有效产品状态未确认",
+      "中央气象台台风预警：22日有效产品状态未确认",
+      "海南市县气象预警：22日有效产品状态未确认"
     ],
     "note": "天气影响不等同于空域管制；继承状态不代表今日无影响；海域风力不代表陆地作业点风速。"
   },
@@ -403,7 +402,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "三亚市县禁飞及空域公告公开检索",
@@ -412,7 +411,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "三沙市县禁飞及空域公告公开检索",
@@ -421,7 +420,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "儋州市县禁飞及空域公告公开检索",
@@ -430,7 +429,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "五指山市县禁飞及空域公告公开检索",
@@ -439,7 +438,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "琼海市县禁飞及空域公告公开检索",
@@ -448,7 +447,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "文昌市县禁飞及空域公告公开检索",
@@ -457,7 +456,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "万宁市县禁飞及空域公告公开检索",
@@ -466,7 +465,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "东方市县禁飞及空域公告公开检索",
@@ -475,7 +474,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "定安市县禁飞及空域公告公开检索",
@@ -484,7 +483,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "屯昌市县禁飞及空域公告公开检索",
@@ -493,7 +492,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "澄迈市县禁飞及空域公告公开检索",
@@ -502,7 +501,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "临高市县禁飞及空域公告公开检索",
@@ -511,7 +510,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "白沙市县禁飞及空域公告公开检索",
@@ -520,7 +519,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "昌江市县禁飞及空域公告公开检索",
@@ -529,7 +528,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "乐东市县禁飞及空域公告公开检索",
@@ -538,7 +537,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "陵水市县禁飞及空域公告公开检索",
@@ -547,7 +546,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "保亭市县禁飞及空域公告公开检索",
@@ -556,7 +555,7 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
       "name": "琼中市县禁飞及空域公告公开检索",
@@ -565,55 +564,43 @@
       "coverage_status": "public_search_limited",
       "official_full_verification": false,
       "source_unavailable": true,
-      "note": "20日独立检索请求已发出，批量返回有限，未穷尽官方栏目"
+      "note": "22日独立检索请求已发出，批量返回有限，未取得可独立核验新增公告，未穷尽官方栏目"
     },
     {
-      "name": "民航局及海南机场等公开组合检索",
+      "name": "民航及海南机场公开组合检索",
       "ok": false,
       "coverage_status": "public_search_limited",
-      "note": "20日组合检索未取得可独立核验的新公告"
-    },
-    {
-      "name": "文昌市人民政府12月中下旬禁飞通告",
-      "url": "https://hndnews.com/p/767642.html",
-      "ok": true,
-      "note": "20日复核权威转载正文，原定21日10时结束"
-    },
-    {
-      "name": "儋州马拉松管控",
-      "url": "https://weibo.com/2/detail/5377537949827870",
-      "ok": false,
-      "note": "20日复核政府署名微博，按所述时段已开始，官方身份待核验"
+      "note": "取得第三方机场运行NOTAM线索，非已核验无人机管制公告"
     },
     {
       "name": "中央气象台每日天气提示",
       "url": "https://www.nmc.cn/publish/weatherperday/index.htm",
       "ok": false,
-      "note": "当日正文未确认",
+      "note": "22日有效产品状态未确认",
       "source_error": true,
       "source_unavailable": true
     },
     {
       "name": "中央气象台天气公报",
-      "url": "https://www.nmc.cn/publish/weather-bulletin/index.htm",
-      "ok": false,
-      "note": "访问失败",
-      "source_error": true,
-      "source_unavailable": true
+      "url": "https://m.nmc.cn/publish/weather-bulletin/index.htm",
+      "ok": true,
+      "note": "22日08时公报已核验，23日起寒潮",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台海洋天气公报",
-      "url": "https://m.nmc.cn/publish/marine/forecast.htm",
-      "ok": false,
-      "note": "当日正文未确认",
-      "source_error": true,
-      "source_unavailable": true
+      "url": "https://www.nmc.cn/f/p-452",
+      "ok": true,
+      "note": "22日06时公报已核验",
+      "source_error": false,
+      "source_unavailable": false
     },
     {
       "name": "中央气象台台风快讯",
       "url": "https://www.nmc.cn/publish/typhoon/typhoon_new.html",
       "ok": false,
-      "note": "页面显示当前无台风，但最后产品为11月11日，时效不能完全确认",
+      "note": "页面显示无台风，最后产品11月11日，时效待确认",
       "source_error": true,
       "source_unavailable": true
     },
@@ -621,7 +608,7 @@
       "name": "中央气象台台风公报",
       "url": "https://www.nmc.cn/publish/typhoon/warning.html",
       "ok": false,
-      "note": "访问失败",
+      "note": "22日有效产品状态未确认",
       "source_error": true,
       "source_unavailable": true
     },
@@ -629,7 +616,7 @@
       "name": "中央气象台台风预警",
       "url": "https://www.nmc.cn/publish/typhoon/warning_index.html",
       "ok": false,
-      "note": "页面返回但产品状态未确认",
+      "note": "22日有效产品状态未确认",
       "source_error": true,
       "source_unavailable": true
     },
@@ -637,7 +624,7 @@
       "name": "海南省气象台海洋天气",
       "url": "https://hainan.weather.com.cn/hytq/index.shtml",
       "ok": true,
-      "note": "20日05时琼州海峡预报已核验",
+      "note": "22日07时预报已核验",
       "source_error": false,
       "source_unavailable": false
     },
@@ -645,7 +632,7 @@
       "name": "海南市县气象预警",
       "url": "https://hainan.weather.com.cn/zhyj/index.shtml",
       "ok": false,
-      "note": "当日预警未确认",
+      "note": "22日有效产品状态未确认",
       "source_error": true,
       "source_unavailable": true
     }
